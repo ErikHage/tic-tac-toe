@@ -1,0 +1,7 @@
+# local files the image does not need: COPY . . would take them in
+.git
+.idea
+.vscode
+.DS_Store
+node_modules
+dist
