@@ -15,6 +15,8 @@ FROM nginx:stable-alpine as production-stage
 
 COPY --from=build-stage /app/dist /usr/share/nginx/html/apps/tic-tac-toe
 
+COPY nginx.conf /etc/nginx/nginx.conf
+
 EXPOSE 80
 
 # Reports whether nginx is serving the app; it restarts nothing by itself.
