@@ -1,4 +1,4 @@
-# local files the image does not need: COPY . . would take them in
+# Local files that the image does not need. Without this list, COPY . . would copy them in.
 .git
 .idea
 .vscode

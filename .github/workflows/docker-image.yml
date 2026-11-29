@@ -1,7 +1,7 @@
 name: Docker image
 
-# Builds the image on every push and pull request, and pushes it to Docker Hub
-# from master only, as ehage/tic-tac-toe:latest and
+# Builds the image on every push and every pull request. Pushes the image to
+# Docker Hub from master only, as ehage/tic-tac-toe:latest and
 # :sha-<commit>.
 #
 # Repository secrets:

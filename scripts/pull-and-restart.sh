@@ -25,7 +25,7 @@ echo Updating current-version from $currentVersionTag to $newVersionTag
 echo $newVersionTag > current-version
 echo "$currentDatetime -> $newVersionTag" >> version-history
 
-# export env variable to be read in docker-compose
+# Export the variable so that docker-compose can read it.
 export VERSION_TAG=$currentVersionTag
 docker-compose down
 
